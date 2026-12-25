@@ -47,39 +47,11 @@ I enjoy solving problems with code, learning new technologies, and turning ideas
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
 
----
 
 
 ---
 
-# 📚 Currently Learning
 
-```text
-DSA
- ↓
-Problem Solving
- ↓
-Full-Stack Development
- ↓
-Generative AI
- ↓
-Building Real-World Projects
-```
-
----
-
-# 🏆 Experience & Achievements
-
-* 🎓 B.Tech Computer Science & Data Science
-* 🌟 Microsoft Learn Student Ambassador
-* 🏆 College Tech War Zone Winner — Agri Advisor
-* 🚀 Built multiple full-stack and AI-powered applications
-* 💡 Participated in hackathons and developer-focused projects
-* 🤖 Currently exploring Generative AI and AI application development
-
----
-
----
 
 # 📫 Connect With Me
 
@@ -90,8 +62,3 @@ Building Real-World Projects
 
 ---
 
-### 💭 My Goal
-
-> **Build useful products, keep learning, and become a better problem solver every day.**
-
-⭐ If you find my projects interesting, feel free to explore my repositories!
